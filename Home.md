@@ -6,7 +6,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ## Symposium
 
-* Questions at [sli.do](https://www.sli.do/) # R980
+* Questions at [sli.do](https://www.sli.do/) # BH19
 
 ## Summary
 

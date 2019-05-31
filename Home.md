@@ -4,6 +4,10 @@ Welcome to the BioHackathon 2019 Wiki.
 
 Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers.
 
+## Symposium
+
+* Questions at [sli.do](https://www.sli.do/) # R980
+
 ## Summary
 
 * [BH19 Topics](http://tinyurl.com/bh19topics)

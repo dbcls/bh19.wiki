@@ -1,14 +1,24 @@
-Welcome to the BioHackathon 2019 Wiki.
+Welcome to the BioHackathon 2019 Wiki!
 
-## Hackathon info
+## Communication
 
-Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers.
+- Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers. **Sign up right now if you haven't!**
+- Join the BH19 Slack workspace from [here](https://join.slack.com/t/bh19/shared_invite/enQtNzI0NjA2MDA4Mjc1LTRiYmIzMTdjNmNjZjZiOTFkZmM2MzQ4MmU1OWE4ZTE3MDBiMTVlZWNjOWNhNDhmOWI0MTIxZWI1MDA1NDcyZmU)!
+  - Tips: Create your hotel room channel with your roommates to find the key location
 
 ## Symposium
 
-* Questions at [sli.do](https://www.sli.do/) # BH19
+- Symposium starts at 10am on 1st September. See [Guide for the symposium day](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Symposium-Day) for more details.
+- Lunch and Dinner are not provided for the symposium day. See [Lunch map](https://github.com/dbcls/bh19/wiki/Lunch-Map-ふくおか-for-the-Symposium-Day) and [Dinner map](https://github.com/dbcls/bh19/wiki/Dinner-Map-ふくおか-for-the-Symposium-Day) to find a local food of your favorite!
 
-## Summary
+## Hackathon
+
+- Hackathon will be held at [the Luigans]() inside the national park.
+  - Close to the beautiful beach, but unfortunately, you are not allowed to swim there.
+  - The venue has a pool though. 
+- For more hackathon details, see the [Guide for the Hackathon](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Hackathon).
+
+## Docs and slides for BH19 summary
 
 * [BH19 Topics](http://tinyurl.com/bh19topics)
 * [BH19 Intermediate wrap up](http://tinyurl.com/bh19mid)
@@ -22,19 +32,15 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ## Schedule at a glance
 
-### Sat, Aug 31
-
-- Arrival to Fukuoka, Japan
-
-### Sun, Sep 1 - Symposium
-
-- 9:00 Registration opens
-- 10:00-18:00 Symposium
-
-### Mon-Fri, Sep 2-6 - Hackathon
-
-- 9:00-19:00 Hackathon
-
-### Sat, Sep 7 - Writethon
-
-- 09:00-12:00 Write up a draft paper
+- Sat, Aug 31
+  - Arrival to Fukuoka, Japan
+- Sun, Sep 1
+  - Symposium at [Nishitetsu Inn Fukuoka](https://inn-fukuoka.nishitetsu-hotels.com/en-gb)
+    - 9:00 Registration opens
+    - 10:00-18:00 Symposium
+- Mon, Sep 2 - Fri, Sep 6
+  - Hackathon at [the Luigans](https://www.luigans.com/)
+  - 9:00 - 19:00
+- Sat, Sep 7
+  - Writethon at [the Luigans](https://www.luigans.com/)
+  - 09:00-12:00 Write up a draft paper

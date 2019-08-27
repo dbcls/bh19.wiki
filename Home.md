@@ -21,7 +21,7 @@ Welcome to the BioHackathon 2019 Wiki!
 
 - Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers. **Sign up right now if you haven't!**
 - Join the BH19 Slack workspace from [here](https://join.slack.com/t/bh19/shared_invite/enQtNzI0NjA2MDA4Mjc1LTRiYmIzMTdjNmNjZjZiOTFkZmM2MzQ4MmU1OWE4ZTE3MDBiMTVlZWNjOWNhNDhmOWI0MTIxZWI1MDA1NDcyZmU)!
-  - Tips: Create your hotel room channel with your roommates to find the key location
+  - Tips: Create your hotel room channel with your roommates to find who has the key
 
 ## Symposium
 

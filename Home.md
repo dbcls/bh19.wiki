@@ -5,7 +5,7 @@ Welcome to the BioHackathon 2019 Wiki!
 - Communication
   - [BioHackathon Mailing List](http://groups.google.com/group/biohackathon)
   - [Slack](https://bh19.slack.com)
-    - [invitation link](https://join.slack.com/t/bh19/shared_invite/enQtNzI0NjA2MDA4Mjc1LTRiYmIzMTdjNmNjZjZiOTFkZmM2MzQ4MmU1OWE4ZTE3MDBiMTVlZWNjOWNhNDhmOWI0MTIxZWI1MDA1NDcyZmU)
+    - [Click to sign up](https://join.slack.com/t/bh19/shared_invite/enQtNzI0NjA2MDA4Mjc1LTRiYmIzMTdjNmNjZjZiOTFkZmM2MzQ4MmU1OWE4ZTE3MDBiMTVlZWNjOWNhNDhmOWI0MTIxZWI1MDA1NDcyZmU)
 - Guides
   - [Guide for the symposium day](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Symposium-Day)
   - [Guide for the Hackathon](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Hackathon)

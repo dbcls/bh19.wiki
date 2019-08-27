@@ -25,7 +25,7 @@ Welcome to the BioHackathon 2019 Wiki!
 ## Symposium
 
 - Symposium starts at 10am on 1st September. See the [Guide for the symposium day](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Symposium-Day) for more details.
-- Lunch and Dinner are not provided for the symposium day. See [Lunch map](https://github.com/dbcls/bh19/wiki/Lunch-Map-ふくおか-for-the-Symposium-Day) and [Dinner map](https://github.com/dbcls/bh19/wiki/Dinner-Map-ふくおか-for-the-Symposium-Day) to find a local food of your favorite!
+- Lunch and Dinner are not provided for the symposium day. See [map for lunch and dinner](https://github.com/dbcls/bh19/wiki/Lunch-and-Dinner-Map-ふくおか-for-the-Symposium-Day) to find a local food of your favorite!
 
 ## Hackathon
 

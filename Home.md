@@ -15,6 +15,7 @@ Welcome to the BioHackathon 2019 Wiki!
   - [BH19 Final wrap up](http://tinyurl.com/bh19final)
   - [BH19 Comments](http://tinyurl.com/bh19comments)
 - [The list of projects](https://github.com/dbcls/bh19/wiki/BH19-Projects)
+- Twitter: #biohack19
 
 ## Communication
 

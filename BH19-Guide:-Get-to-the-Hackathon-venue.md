@@ -1,9 +1,9 @@
 ## Bus from Nishitetsu Inn Fukuoka
 
 - BH19 Bus departs at 8AM from the Nishitetsu Inn Fukuoka, the Symposium venue
-- Gather at the hotel lobby **BEFORE** 8
-  - It's a Japanese bus company which works always on time, and don't wait for you!
-  - If you missed the bus, OK you had a good time last night, calm down and see below
+- Gather at the hotel lobby at **7:40 AM**
+  - It's a Japanese bus company which works always on time, and doesn't wait for you!
+  - If you missed the bus, OK you had a good time last night, calm down and see below.
 
 ## In case you missed the bus
 
@@ -31,7 +31,7 @@
 
 #### Option 3: Ferry
 
-- Go to Bayside Place Hakata
+- Go to Bayside Place Hakata (20mins walk)
   - https://goo.gl/maps/UUhsvd4pTEUkSbiQ6
 - Take Uminaka Line (20mins, 1000JPY)
   - The ferry departs at 9:55AM

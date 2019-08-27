@@ -1,5 +1,17 @@
 Welcome to the BioHackathon 2019 Wiki!
 
+## Quick link
+
+- Guides
+  - [Guide for the symposium day](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Symposium-Day)
+  - [Guide for the Hackathon](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Hackathon)
+- Materials (WIP)
+  - [BH19 Topics](http://tinyurl.com/bh19topics)
+  - [BH19 Intermediate wrap up](http://tinyurl.com/bh19mid)
+  - [BH19 Final wrap up](http://tinyurl.com/bh19final)
+  - [BH19 Comments](http://tinyurl.com/bh19comments)
+- [The list of projects](https://github.com/dbcls/bh19/wiki/BH19-Projects) 
+
 ## Communication
 
 - Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers. **Sign up right now if you haven't!**
@@ -17,18 +29,6 @@ Welcome to the BioHackathon 2019 Wiki!
   - Close to the beautiful beach, but unfortunately, you are not allowed to swim there.
   - The venue has a pool though. 
 - For more hackathon details, see the [Guide for the Hackathon](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Hackathon).
-
-## Docs and slides for BH19 summary
-
-* [BH19 Topics](http://tinyurl.com/bh19topics)
-* [BH19 Intermediate wrap up](http://tinyurl.com/bh19mid)
-* [BH19 Final wrap up](http://tinyurl.com/bh19final)
-* [BH19 Comments](http://tinyurl.com/bh19comments)
-
-## Projects
-
-* Foo
-* Bar
 
 ## Schedule at a glance
 

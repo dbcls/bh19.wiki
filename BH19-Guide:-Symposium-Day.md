@@ -2,8 +2,19 @@
 
 - It is prohibited to have lunch or dinner at the venue!
 - The organizers do **NOT** provide lunch or dinner for the day of the symposium.
-  - Find your favorite at Fukuoka, the city of unique cuisine culture! See the restaurant list below.
+  - Find your favorite at Fukuoka, the city of unique cuisine culture!
+    - Lunch: https://github.com/dbcls/bh19/wiki/Lunch-Map-ふくおか-for-the-Symposium-Day
+    - Dinner: https://github.com/dbcls/bh19/wiki/Dinner-Map-ふくおか-for-the-Symposium-Day
   - Ask organizers on [Slack](https://bh19.slack.com) for more local tips.
+- Ask questions to speakers via [sli.do](https://www.sli.do/). Use the event code #BH19 to log in.
+
+## Schedule
+
+- 9:00 Registration Open
+- 10:00 Symposium Morning Session
+- 12:15 Lunch on your own
+- 14:00 Symposium Afternoon Session
+- 18:30 Symposium Closing, Dinner on your own (Fun Fukuoka night!)
 
 ## The venue
 
@@ -15,7 +26,6 @@ Nishitetsu Inn Fukuoka
 
 #### Access
 
-
 - Take the Kuko Line (Airport line) and get off at the Nakasu-kawabata station 
   - From Fukuoka airport: 15mins
   - From Hakata train station: 8mins
@@ -23,15 +33,3 @@ Nishitetsu Inn Fukuoka
 
 ![Map to the symposium venue](https://gyazo.com/f2848ebdc14316a163bccf00df089cfb.png)
 
-## Schedule
-
-- 9:00 Registration Open
-- 10:00 Symposium Morning Session
-- 12:15 Lunch on your own
-- 14:00 Symposium Afternoon Session
-- 18:30 Symposium Closing, Dinner on your own (Fun Fukuoka night!)
-
-## Restaurants 
-
-- Lunch: https://github.com/dbcls/bh19/wiki/Lunch-Map-ふくおか-for-the-Symposium-Day
-- Dinner: https://github.com/dbcls/bh19/wiki/Dinner-Map-ふくおか-for-the-Symposium-Day

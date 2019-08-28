@@ -1,4 +1,4 @@
-# BioHackathon 2019 Symposium: 1st September 2019
+The BioHackathon 2019 Symposium is held on 1st September 2019 at Nishitetsu Inn Fukuoka.
 
 The tentative session schedule and the speakers' slides is [HERE](https://docs.google.com/spreadsheets/d/146SQHe5zoHk0ChSPfR2HLC-HdedoCAItCUM9w4s0kdg/edit#gid=0)
 

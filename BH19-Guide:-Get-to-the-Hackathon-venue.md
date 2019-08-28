@@ -16,10 +16,10 @@
 - Find "Hearts Bus Station Hakata (ハーツバスステーション博多)" 
   - https://goo.gl/maps/ysz2wUKepFyGjRGR6
 - Get the bus to the Luigans
-  - Departure time: 7:30, 9:25, 11:00, 12:30
+  - Departure time: 8:35, 10:15, 11:50, 13:15
 - For more shuttle information: https://www.luigans.com/wp-content/themes/tlf/common/pdf/access_bustime.pdf
 
-![shuttle to the hackathon venue](https://gyazo.com/783dc180d129686cf33c44293118bcbd.png)
+![shuttle to the hackathon venue](https://gyazo.com/b216e385119e5cd69dbbd0e03f95fb8e.png)
 
 
 #### Option 2: Train

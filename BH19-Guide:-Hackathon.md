@@ -10,7 +10,7 @@
 ||5pm|Hack|
 |Wed|10am|Hack|
 ||1pm|Hack|
-||5pm|Middle wrap-up ([slide](http://tinyurl.com/bh19mid))|
+||3pm|Middle wrap-up ([slide](http://tinyurl.com/bh19mid))|
 |Thu|10am|Hack|
 ||1pm|Hack|
 ||5pm|Hack|

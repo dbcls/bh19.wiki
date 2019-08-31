@@ -117,7 +117,7 @@ Fukuoka is the city which is famous as "the city where everything tastes good". 
   - The authentic local Japanese plates with fresh fish. Various options of different fish.
 - [Kumorebi (Haruyoshi)](https://goo.gl/maps/X1EqYHi46wUuwazc6)
   - A small Sake bar where Sake-mania Japanese ladies welcome guests. Seat reservation recommended.
-- [Fukuoka Freedom Night Market (Nakasu/Seiryu Park)](https://yokanavi.com/en/event/178808/)
+- [Fukuoka Night Market (Nakasu/Seiryu Park)](https://yokanavi.com/en/event/178808/)
 
 
 ## Options for vegetarian/vegan/halal

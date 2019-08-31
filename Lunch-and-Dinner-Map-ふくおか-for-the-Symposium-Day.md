@@ -121,8 +121,6 @@ Fukuoka is the city which is famous as "the city where everything tastes good". 
   - Want to try some local microbrewers' beer? Here is your destination.
 - [Umeyama-Teppei Shokudo (Watanabe-Dori)](https://goo.gl/maps/z35ogVoMebxuNEoa9)
   - The authentic local Japanese plates with fresh fish. Various options of different fish.
-- [Yoshida (Tenjin)](https://goo.gl/maps/Q99XfvYMfDGU9UTi9)
-  - The best Tai-chaduke (Red seabream on rice with soup, a Japanese bowl) restaurant close to the symposium venue
 - [Kumorebi (Haruyoshi)](https://goo.gl/maps/X1EqYHi46wUuwazc6)
   - A small Sake bar where Sake-mania Japanese ladies welcome guests. Seat reservation recommended.
 

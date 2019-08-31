@@ -37,8 +37,6 @@ Tonkotsu ramen (ramen with pork-born stock soup) is the most famous local food f
 
 - [Ichiran the main shop (Nakasu)](https://goo.gl/maps/r2Zvv2Go3YzVSKQi7)
   - Just across the river from the venue and you can find one of the most famous Hakata Ramen chain
-- [Ramen Unari (Nakasu)](https://goo.gl/maps/mHBDgNMfPAo2Ztrh6)
-  - A modern Hakata Ramen
 - [Ramen Ichiryu (Nakasu-Kawabata)](https://goo.gl/maps/S3zMy6YsQRSb3EqcA)
   - A traditional Hakata Ramen
 - [Ganso Nagahamaya (Nakasu-Kawabata)](https://goo.gl/maps/PZEBzgL7tn5vxDGX8)
@@ -65,7 +63,7 @@ Another noodle popular for locals. The noodles are cooked well and become very s
 
 Dumplings are from China, but it is said that Chinese dumplings are cooked by steam. The standard Japanese dumplings are flown by a pan. The Fukuoka style is the small dumplings flown by a round-shaped iron pan with some Japanese Yuzu chili. Best friend of a hot and humid day of Japanese summer and Japanese style lager.
 
-- Tetsunabe [(Nakasu)](https://goo.gl/maps/eMbNf8qpSb9xtD4z9), [Nishinakasu](https://goo.gl/maps/qo12mzejxxhJ2cEB9) (Dinner only)
+- [Tetsunabe Nishinakasu](https://goo.gl/maps/qo12mzejxxhJ2cEB9) (Dinner only)
   - The origin of the Fukuoka style gyoza.
 - [Temujin Gyoza (Tenjin)](https://goo.gl/maps/Bhn8PJQrMDyFp3jT9) (Dinner only)
   - The local favorite, it is not a standard Fukuoka style, but it is Temujin style.
@@ -109,10 +107,6 @@ Fukuoka is the city which is famous as "the city where everything tastes good". 
   - A modern Japanese style restaurant where fish swim inside. Enjoy fresh seafood.
 - [Tsutsuji-an (Daimyo)](https://goo.gl/maps/tcoYQ5rbfU1KSxbbA)
   - A relaxing space you can enjoy various kinds of seafood including local specialty, fresh squid sashimi.
-- [Hyo-tei Bekkan (Daimyo)](https://goo.gl/maps/C6GQKasfPD2ni5XSA)
-  - An izakaya restaurant of private rooms with local specialties
-- [Kurasu (Imaizumi)](https://goo.gl/maps/6rQn75REHAwTPSQK7)
-  - A small izakaya restaurant with great fish, seat reservation recommended
 - [Mentaiju (Nishinakasu)](https://goo.gl/maps/f6mjAGUtdv454TDm9)
   - The restaurant of bento-style mentaiko, spicy fish egg, which is another popular local food
 - [Isogai (Tenjin)](https://goo.gl/maps/ufvS4bSXYXyN3PmL7)

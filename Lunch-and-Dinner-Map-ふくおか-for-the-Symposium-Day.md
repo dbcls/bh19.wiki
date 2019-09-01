@@ -50,8 +50,6 @@ Tonkotsu ramen (ramen with pork-born stock soup) is the most famous local food f
 
 Another noodle popular for locals. The noodles are cooked well and become very soft so you can cut them by chopsticks. The soup is made from Japanese style soup stocks mostly with dried fish or dried seaweeds and soy source. Locals have it for daily lunch, and best for a hangover as well.
 
-- [Yataro Udon (Nishinakasu)](https://goo.gl/maps/DSoowuKsi7uUVtR46)
-  - One of the local's favorites. An authentic Hakata udon.
 - [Noko Udon (Tenjin)](https://goo.gl/maps/Y2oazSgS9rkxiWSS7)
   - Another soul food for locals. Basic udon with local atmosphere.
 - [West (Tenjin)](https://goo.gl/maps/vVd4AUQzg5u6Uhqv9)

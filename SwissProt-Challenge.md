@@ -58,6 +58,7 @@ WHERE
 
 ## GO Functions
 
+```sparql
 PREFIX keywords:<http://purl.uniprot.org/keywords/> 
 PREFIX uniprotkb:<http://purl.uniprot.org/uniprot/> 
 PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 
@@ -109,6 +110,7 @@ WHERE
                    up:attribution /up:evidence ?eco .
   		?o rdfs:subClassOf ?sup .
 }
+```
 
 ## Rhea catalytic activity
 

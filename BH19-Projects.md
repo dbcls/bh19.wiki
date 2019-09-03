@@ -18,6 +18,12 @@
 
 - Link to the discussion note: [Phenotype](Phenotype)
 - Members
-  - Name (Affiliation)
+  - Toyofumi Fujiwara (DBCLS)*
+  - Orion Buske (Gene42)
+  - Jaemoon Shin (DBCLS)
+  - Kota Ninomiya (University of Tokyo )
+  - Hiroyuki Mishima (Nagasaki Univ)
+  - Yasunori Yamamoto (DBCLS)
+  - Soichi Ogishima (ToMMo, Tohoku Univ)
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #phenotype

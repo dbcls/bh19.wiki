@@ -5,3 +5,11 @@
   - Name (Affiliation)
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #hoge
+
+## Logic programming
+
+- Link to the discussion note: [Logic Programming and RDF](Logic-Programming-and-RDF)
+- Members
+  - Name (Affiliation)
+- GitHub repo: https://github.com/hoge/fuga
+- Slack channel: #hoge

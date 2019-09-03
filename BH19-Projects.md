@@ -13,3 +13,11 @@
   - Name (Affiliation)
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #hoge
+
+## Phenotype / disease (nanbyo) / pedigree
+
+- Link to the discussion note: [Phenotype / disease (nanbyo) / pedigree](Phenotype / disease (nanbyo) / pedigree)
+- Members
+  - Name (Affiliation)
+- GitHub repo: https://github.com/hoge/fuga
+- Slack channel: #phenotype

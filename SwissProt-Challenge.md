@@ -1,6 +1,6 @@
 ## Diseases
 
-```
+```sparql
 PREFIX keywords:<http://purl.uniprot.org/keywords/> 
 PREFIX uniprotkb:<http://purl.uniprot.org/uniprot/> 
 PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 

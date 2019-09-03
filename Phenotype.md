@@ -1,4 +1,4 @@
-# Phenotype
+# Phenotype / disease (nanbyo) / pedigree
 
 ## Introduction
 

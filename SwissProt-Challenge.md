@@ -99,7 +99,7 @@ PREFIX slm:<https://swisslipids.org/rdf/>
 PREFIX sp:<http://spinrdf.org/sp#> 
 PREFIX uberon:<http://purl.obolibrary.org/obo/uo#> 
 PREFIX up:<http://purl.uniprot.org/core/> 
-SELECT ?s ?o ?sup ?eco ?go
+SELECT ?s ?o ?sup ?eco ?go ?tax
 WHERE
 {
         ?s up:classifiedWith ?o .
@@ -109,6 +109,7 @@ WHERE
                    rdf:object ?o ;
                    up:attribution /up:evidence ?eco .
   		?o rdfs:subClassOf ?sup .
+  		?s up:organism ?tax .
 }
 ```
 

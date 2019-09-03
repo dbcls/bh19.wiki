@@ -16,7 +16,7 @@
 
 ## Phenotype / disease (nanbyo) / pedigree
 
-- Link to the discussion note: [Phenotype / disease (nanbyo) / pedigree](Phenotype / disease (nanbyo) / pedigree)
+- Link to the discussion note: [Phenotype](Phenotype)
 - Members
   - Name (Affiliation)
 - GitHub repo: https://github.com/hoge/fuga

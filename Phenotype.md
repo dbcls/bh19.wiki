@@ -7,10 +7,8 @@
 
 Nanbyo concepts have usually no 1:1 relationship with English disease concepts. 
  
-- Drare nanbyo list
-  https://ddrare.nibiohn.go.jp/cgi-bin/clinical_trials.cgi?db=disease_who
-- 臨床個人調査票 (Clinical research forms)
-  http://www.nanbyou.or.jp/
+- [Drare nanbyo list](https://ddrare.nibiohn.go.jp/cgi-bin/clinical_trials.cgi?db=disease_who)
+- [臨床個人調査票](http://www.nanbyou.or.jp/) (Clinical research forms)
 - 
 https://docs.google.com/spreadsheets/d/1li17DBKjHCwyCTiX2M02XGEIMrbglkSaY89W9kyUdZ8/edit?usp=sharing
 指定難病

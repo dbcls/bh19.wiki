@@ -14,4 +14,13 @@ Code: https://github.com/bio-ontology-research-group/interpretable-learning/tree
 
 ## Challenge
 
-Worked on defining a framework to run prediction/evaluation challenges for machine learning (and other) models using SPARQL endpoints. 
+Worked on defining a framework to run prediction/evaluation challenges for machine learning (and other) models using SPARQL endpoints. The main idea is to define an endpoint and a SPARQL query that retrieves pairs or triples, allow people to submit new (predicted) pairs/triples, and evaluate over time which of the predictions became true. To achieve this goal, the SPARQL query is re-run in frequent intervals (e.g., monthly) and the predictions are evaluated continuously against the triples that became true (or false) at a later time.
+
+Worked with Maxat, Jerven, Toshiaki.
+
+Available at http://challenge.biohackathon.org. Code available at https://github.com/bio-ontology-research-group/biochallenge.
+
+## Common Workflow Language
+
+Learned about CWL workflows and the tools surrounding the CWL infrastructure. Learned how to run cwltool. Later worked with toil on a slurm cluster. Found some bugs which we fixed live in the code, but which have now been fixed in develop branch of toil, will run with next release.
+

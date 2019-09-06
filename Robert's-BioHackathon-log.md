@@ -38,3 +38,10 @@ Metagenomics assembly for Tara Oceans we looked at is https://www.ebi.ac.uk/meta
 The pipeline used for the assembly is at https://www.ebi.ac.uk/metagenomics/pipelines/4.1. CWL for the pipelines are at https://github.com/EBI-Metagenomics/ebi-metagenomics-cwl/tree/master/workflows.
 
 Learned from Miguel.
+
+## FLOPO and Plant Phenotypes
+
+Released a new version of FLOPO after requests from Hiroshi; FLOPO now includes classes for seed weight.
+In the process, found a bug in PATO (https://github.com/pato-ontology/pato/issues/265) which causes some classes in FLOPO to become unsatisfiable. Waiting for PATO to fix this upstream.
+
+Discussed a bit the ontology model for agriculture, mainly the soy bean usecase the ontology group was working on.

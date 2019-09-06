@@ -45,3 +45,5 @@ Released a new version of FLOPO after requests from Hiroshi; FLOPO now includes 
 In the process, found a bug in PATO (https://github.com/pato-ontology/pato/issues/265) which causes some classes in FLOPO to become unsatisfiable. Waiting for PATO to fix this upstream.
 
 Discussed a bit the ontology model for agriculture, mainly the soy bean usecase the ontology group was working on.
+
+Worked with Hiroshi, Claus, and the ontology group.

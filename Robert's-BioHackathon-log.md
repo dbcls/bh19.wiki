@@ -1,6 +1,6 @@
-# Projects
+# Hackathon log
 
-I worked on these topics:
+So I won't forget...
 
 ## Interpretable learning
 

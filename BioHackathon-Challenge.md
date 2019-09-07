@@ -1,4 +1,15 @@
 
+Members:
+* Maxat Kulmanov
+* Jerven Bolleman
+* Shuichi Kawashima
+* Toshiaki Katayama
+* Mona Alshahrani
+* Nuria Queralt-Rosinach
+* Michel Dumontier
+* Robert Hoehndorf
+* ...
+
 ## State the problem you worked on
 
 ## Give the state-of-the art/plan

@@ -1,7 +1,12 @@
 # Project title
 
 - Author 1 with ORCIDs(!) http://orcid.org/0000000000
-- 
+
+- Alexander Garcia http://orcid.org/0000-0003-1238-2539
+- Joel Ingulsrud 
+- Erick Antezana https://orcid.org/0000-0002-2497-8236
+- Leyla Garcia https://orcid.org/0000-0003-3986-0510
+- Victoria Dominguez
 
 ## State the problem you worked on
 

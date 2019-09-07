@@ -10,11 +10,13 @@ Project title
 4. Write a conclusion
 5. Write up any future work
 
+We suggest to use either github markdown (wiki or a README.md) or the https://osf.io/ wiki pages which you can create when you open an account with ORCID.
+
 In addition provide a figure with caption (if applicable) and
 Also provide a URL to your Jupyter notebook/github repo and data (as research objects)
 
 The general idea is that we will compile a metadocument as the biohackathon 2019 report. When every project sticks
-to this layout the reader knows what to expect when reading about every project. This is about the reader experience. So please stick with this 'flow'.
+to this layout the reader knows what to expect when reading about every project. This is about the reader experience rather than the author experience! So please stick with this 'flow'.
 
 ### Example:
 

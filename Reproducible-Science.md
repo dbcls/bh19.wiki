@@ -45,7 +45,6 @@ Future!
 * Slack channel: none
 * STATUS: 
 
-- the paper has been submitted on the 4th of Sept to PLoS Computational Science (Ten simple rules)
-- Toshiaki is the corresponding author
-- a cover letter has also been submitted along with the manuscript. In that letter, several reviewers were proposed
-- 
+1. the paper has been submitted on the 4th of Sept to PLoS Computational Science (Ten simple rules)
+1.  Toshiaki is the corresponding author
+1.  a cover letter has also been submitted along with the manuscript. In that letter, several reviewers were proposed

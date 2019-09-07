@@ -1,7 +1,7 @@
 # Phenotype / disease (nanbyo) / pedigree
 
 ## Writethon
-- [HackMD] (https://hackmd.io/xIwM5tSKRQOL-TvEbUv38w?both)
+- [HackMD](https://hackmd.io/xIwM5tSKRQOL-TvEbUv38w?both)
 
 ## Introduction
 

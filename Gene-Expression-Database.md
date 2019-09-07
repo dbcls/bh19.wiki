@@ -3,7 +3,7 @@
 
 ## Members
 - Hiromasa Ono [https://orcid.org/0000-0001-8675-963X](https://orcid.org/0000-0001-8675-963X)
-- Hidemasa Bono
+- Hidemasa Bono [https://orcid.org/0000-0003-4413-0651](https://orcid.org/0000-0003-4413-0651)
 - Takeya Kasukawa
 - Takeru Nakazato [https://orcid.org/0000-0002-0706-2867](https://orcid.org/0000-0002-0706-2867)
 - Shuya Ikeda

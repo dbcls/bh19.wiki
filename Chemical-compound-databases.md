@@ -9,8 +9,9 @@
 - Hideki Hatanaka https://orcid.org/0000-0002-0587-2460
 
 ## State the problem you worked on
-- DruMAP (drug metabolism/pharmacokinetics database)
+- RDFization of DruMAP (drug metabolism/pharmacokinetics database)
 - Nikkaji (chemical compound dictionary (ja/en))
+-- Its RDF has changed as the provider 
 
 ## Give the state-of-the art/plan
 

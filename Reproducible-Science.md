@@ -1,4 +1,6 @@
-# Project title
+# Reproducible Science
+
+## Team Members
 
 - Alexander Garcia http://orcid.org/0000-0003-1238-2539
 

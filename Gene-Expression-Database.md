@@ -18,7 +18,7 @@
     - Development of RefEx Version 2
         - RefEx (https://refex.dbcls.jp/) is a webtool to make it easy to browse the reference data for gene expression
         - Preparation and validation of on-going expression datasets (GTEx V8, Fruit fly, rice and Silkworm) for RefEx V2
-- Make index of public gene expression databases (NCBI Gene Expression Omn　ibus, EBI ArrayExpress and DDBJ Genomic Expression Archive).
+- Make an index of public gene expression databases (NCBI Gene Expression Omnibus, EBI ArrayExpress and DDBJ Genomic Expression Archive).
 - Making cell lines description of BioSample metadata to be semantic.
 
 ## Describe what you have done/results starting with The working group created...
@@ -42,7 +42,7 @@
     - Constructed SPARQL for searching SRA data by sample species including child taxonomies.
     - Hacked codes to visualize statistics of SRA by project type, sequencing platforms, and sample taxonomy.
 - Indexing workflow for All of gene expression (AOE) https://aoe.dbcls.jp/ was updated for new DBCLS SRA API (JSON).
-    - AOE index was updated using brandnew workflow codes.
+    - AOE index was updated using brand new workflow codes.
 
 
 ## Write a conclusion

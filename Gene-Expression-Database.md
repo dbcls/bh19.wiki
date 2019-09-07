@@ -8,3 +8,25 @@
 - Takeru Nakazato
 - Shuya Ikeda
 - Naoya Oishi
+
+## State the problem you worked on
+
+It is still a big problem.
+
+## Give the state-of-the art/plan
+
+The working group has a plan...
+
+## Describe what you have done/results starting with The working group created...
+
+The working group created this. https://yourawesomeproduct.org
+
+## Write a conclusion
+
+The working group made a solution for the problem.
+
+## Write up any future work
+
+Future!
+
+---

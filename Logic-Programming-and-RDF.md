@@ -15,3 +15,15 @@ Recently, a number of biological databases have been developed on the basis of R
 Here, we use SPARQLProg technology to compose building blocks to realize high-level programming by wrapping access to existing SPARQL endpoints as Prolog code. The examples we developed include MBGD, KEGG OC, TogoVar, JCM, Allie, EBI BioSamples, UniProt, and DesGeNET. Future work includes using these Prolog codes as building blocks for integrative analysis.
 
 Uchiyama, I., Mihara, M., Nishide, H., Chiba, H., & Kato, M. (2018). MBGD update 2018: microbial genome database based on hierarchical orthology relations covering closely related and distantly related comparisons. Nucleic acids research, 47(D1), D382-D389.
+
+##  Relational Biolink type inference for mediKanren
+
+* Remote member Nada Amin, Chris Mungall, Deepak Unni, Will Byrd
+
+* Goal: implement a relational type inferencer for the Biolink model in miniKanren, which can be integrated into mediKanren
+
+* Nada added a `yaml` subdirectory to the mediKanren GitHub page:
+
+https://github.com/webyrd/mediKanren
+
+** `yaml2sexp.py` generates the `biolink.scm` file, which contains an s-expression version of the Biolink yaml file

@@ -1,9 +1,9 @@
 In the pre-print process we should emphasize the structure of a (pre-publishable)
 subdocument. For the 2017 report we stuck to:
 
-Project title
+### Project title
 
-Authors with ORCIDs(!)
+### Authors with ORCIDs(!)
 
 1. State the problem you worked on
 2. Give the state-of-the art/plan

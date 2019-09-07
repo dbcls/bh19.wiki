@@ -34,6 +34,7 @@ Future!
 * Goal: how to publish JNs. Create a one-page [Author Guidelines document](https://docs.google.com/document/d/1ENz14v6hMOg3CHDNVwxNw5ah72pJN5yDQy2r_XqCm_M/edit?ts=5d6cd5ce#heading=h.nwg4eoq757r6) based on a simplified GitHub + mybinder.org scenario.
 * Link to the project page: [https://github.com/dbcls/bh19/wiki/Reproducible-Science](https://github.com/dbcls/bh19/wiki/Reproducible-Science)
 * Slack channel: [#reproscience](https://bh19.slack.com/messages/CMZTQQ493)
+* Journal of Research Objects home page: [jro.world](https://jro.world)
 
 # Final steps on ten simple rules hackathon publication
 * Category: Publication

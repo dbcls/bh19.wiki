@@ -37,6 +37,15 @@ We also intend to create a functional OWL artifact based on our model. We plan t
 
 To  enhance community impact of our work, we will attempt to contribute any classes created within the application ontology that show more general value to the appropriate reference ontologies. 
 
+# Investigation of ontologies and schema for validating RDF
+
+- Atsuko Yamaguchi
+- Kouji Kozaki
+- Keiichiro Nishiyama
+
+## State the problem you worked on
+
+
 # Development of environment observation system
 
 - Norio Kobayashi (0000-0002-2962-0073)

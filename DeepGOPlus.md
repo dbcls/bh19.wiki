@@ -12,6 +12,10 @@ building a searchable, browsable and downloadable dataset of predicted functions
 for more than 160 million proteins in UniProtKB.
 
 ## Give the state-of-the-art/plan
+Currently, DeepGOPlus has an online website which can run predictions for
+submitted protein sequences. However, the website does not provide predictions
+for download and running predictions take some time. We plan to solve this
+problem by storing predictions for almost all of available protein sequences.
 
 ## Describe what you have done/results starting with The working group created...
 

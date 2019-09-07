@@ -10,7 +10,7 @@
 - Akihiro Fujita
 - Daisuke Shinmachi [https://orcid.org/0000-0002-2591-3987](https://orcid.org/0000-0002-2591-3987)
 - Masaaki Shiota
-- Nobuyuki Aoki
+- Nobuyuki Aoki [https://orcid.org/0000-0002-5928-5931](https://orcid.org/0000-0002-5928-5931)
 - Yu Watanabe
 
 

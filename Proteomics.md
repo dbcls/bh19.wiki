@@ -19,7 +19,7 @@ The working group aimed to improve proteomics database ...
 
 ## Describe what you have done/results starting with The working group created...
 
-The following tasks were accomplished during the BH19: 1) variant data inclusion
+The following tasks were accomplished during the BH19: 1) Protein view for genetic variation data from TogoVar. 2) User data upload for comparison and differential expression analysis
 
 ## Write a conclusion
 

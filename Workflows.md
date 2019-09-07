@@ -11,7 +11,7 @@
 - [Kozo Nishida](http://orcid.org/0000-0001-8501-7319)
 - [Naohisa Goto](http://orcid.org/0000-0001-8953-046X)
 - [Masahiro Kasahara](http://orcid.org/0000-0001-8430-1414)
-- Takeshi Fujino
+- [Takeshi Fujino](https://orcid.org/0000-0001-5862-1203)
 - [Ioanna Kalvari](https://orcid.org/0000-0001-9424-9197)
 - [Miguel Boland](https://orcid.org/0000-0002-2703-8936)
 - [Norio Shinkai](https://orcid.org/0000-0001-7998-8493)

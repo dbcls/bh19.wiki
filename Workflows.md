@@ -95,9 +95,9 @@ We are working on workflow engines that includes:
        - Here is an example of the badge that shows how cwltool supports container supporting feature:
        - 
 4. [Write a conclusion]
-5. 
+    - We got it!
 6. [Write up any future work]
-
+    - We will add badges to other workflow engines.
 
 #### cwltool (Michael R. Crusoe)
 
@@ -187,6 +187,7 @@ Wikipathways ([WP3604](https://www.wikipathways.org/index.php/Pathway:WP3604))
 2. Give the state-of-the art/plan
 3. Describe what you have done/results starting with
    The working group created...
+   - https://github.com/tom-tan/cwl-for-remote-container-template
 4. Write a conclusion
 5. Write up any future work
 

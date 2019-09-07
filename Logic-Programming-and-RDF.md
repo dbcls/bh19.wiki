@@ -8,3 +8,10 @@ based on existing facilities for using logic programming in conjunction with SPA
 Interestingly we found existing initiatives in Prolog. Chris Mungall (also attending the hackathon)
 is working on [SparqlProg](https://github.com/cmungall/sparqlprog) which provides sophisticated 
 mapping of logic queries to SPARQL. Another find is [ClioPatria](http://www.semantic-web-journal.net/system/files/swj1074.pdf) by Jan Wielemaker the main author of SWI-Prolog. Amazingly, there exist even bindings for [ClioPatria and Python](http://wi.hwtk.de/WLP2018/Papers/WLP_2018_paper_4.pdf), for example, though the repo is not found yet.
+
+## Application of SPARQLProg to biological databases
+
+Recently, a number of biological databases have been developed on the basis of RDF supporting SPARQL access. For effectively extracting information by combining these databases, writing complicated SPARQL queries are required. However, composing complex SPARQL queries is bothersome work due to the lack of modularized structure in SPARQL. Thus, high-level programming methodology on the basis of SPARQL endpoint is necessary.
+Here, we use SPARQLProg technology to compose building block to realize high-level programming by wrapping access to existing SPARQL endpoints as Prolog code. The examples we developed includes MBGD, KEGG OC, TogoVar, JCM, and Allie. Future work includes using these Prolog codes as building blocks to integrative analysis.
+
+

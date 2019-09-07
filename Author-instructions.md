@@ -12,7 +12,7 @@ subdocument. For the 2017 report we stuck to:
 4. Write a conclusion
 5. Write up any future work
 
-We suggest to use either github markdown (wiki or a README.md) or the https://osf.io/ wiki pages which you can create when you open an account with ORCID. Make sure we can find this information by adding a group page on the [wiki](https://github.com/dbcls/bh19) of this biohackathon. 
+We suggest to use either github markdown (wiki or a README.md) or the https://osf.io/ wiki pages which you can create when you open an account with ORCID. [HackMD](https://hackmd.io/) is another option. Make sure we can find this information by adding a group page on the [wiki](https://github.com/dbcls/bh19) of this biohackathon. 
 
 In addition provide a figure with caption (if applicable) and
 Also provide a URL to your Jupyter notebook/github repo and data (as research objects)

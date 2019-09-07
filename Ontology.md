@@ -13,10 +13,9 @@
 
 # Development of environment observation system
 
-
-- Authors 1 with ORCID
-- Authors name with ORCID
+- Norio Kobayashi (0000-0002-2962-0073)
 
 ## State the problem you worked on
+As a challenge of development of IoT (Internet of Things) device which 
 
 ## Give the state-of-the-art/plan

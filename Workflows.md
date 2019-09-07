@@ -1,17 +1,17 @@
 # Workflow
 
-authors
-Hirotaka Suetake
-Michael R. Crusoe
-Manabu Ishii
-Tazro Ohta
-Tomoya Tanjo
-Alex Kanitz
-Ralf Schmidt
-Kozo Nishida
-Naohisa Goto
-Masahiro Kasahara
-Takeshi Fujino
+## Authors
+- Hirotaka Suetake
+- Michael R. Crusoe
+- Manabu Ishii
+- Tazro Ohta
+- Tomoya Tanjo
+- Alex Kanitz
+- Ralf Schmidt
+- Kozo Nishida
+- Naohisa Goto
+- Masahiro Kasahara
+- Takeshi Fujino
 
 
 In the pre-print process we should emphasize the structure of a (pre-publishable)

@@ -44,6 +44,7 @@ To  enhance community impact of our work, we will attempt to contribute any clas
 - Keiichiro Nishiyama
 
 ## State the problem you worked on
+RDFS/OWL can be useful to search data efficiently from LOD if data follows data models defined by them. To use restrictions from OWL/RDFS for search of RDF dataset, how real datasets follow restrictions should be investigated. To do so, RDF dataset validation using restrictions with owl/rdfs are considered.
 
 ## Give the state-of-the-art/plan
 

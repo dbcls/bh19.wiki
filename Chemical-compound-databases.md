@@ -23,7 +23,7 @@ The working group has a plan...
 We have obtained the specification of Nikkaji RDF, and have developed a python script to convert the original Nikkaji (in JSON format) to RDF format. We tested the script on a portion of Nikkaji JSON data and confirmed that the output is in accordance with the specification.
 In the process of testing, we found  many tricky structures, for example, LISP-like lists of compound names.
 We decided to discard the structure and order information of names for easier searching of names.
-We defined the newly created schema in the form of a schema diagram.
+We defined a newly created schema in the form of a schema diagram.
 
 We also compared Nikkaji and PubChem and found non 1-to-1 correspondence. The list of such entries were shared, and the inconsistencies were classified.
 

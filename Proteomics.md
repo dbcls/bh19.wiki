@@ -28,3 +28,6 @@ The working group made a solution for the problem.
 ## Write up any future work
 
 Future!
+
+## Reference
+Moriya, Y., Kawano, S., Okuda, S., Watanabe, Y., Matsumoto, M., Takami, T., Kobayashi, D., Yamanouchi, Y., Araki, N., Yoshizawa, A. C., Tabata, T., Iwasaki, M., Sugiyama, N., Tanaka, S., Goto, S., Ishihama, Y. (2019). The jPOST environment: an integrated proteomics data repository and database. Nucl. Acids Res. 47 (D1). doi: 10.1093/nar/gky899

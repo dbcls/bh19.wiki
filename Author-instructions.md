@@ -3,6 +3,8 @@ subdocument. For the 2017 report we stuck to:
 
 Project title
 
+Authors with ORCIDs(!)
+
 1. State the problem you worked on
 2. Give the state-of-the art/plan
 3. Describe what you have done/results starting with

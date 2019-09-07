@@ -20,10 +20,13 @@
 - Members
   - Toyofumi Fujiwara (DBCLS)*
   - Orion Buske (Gene42)
+  - Mariel Marshall (StagePage)
   - Jaemoon Shin (DBCLS)
-  - Kota Ninomiya (University of Tokyo )
+  - Ryota Yamada (Fuku)
+  - Kota Ninomiya (University of Tokyo)
   - Hiroyuki Mishima (Nagasaki Univ)
   - Yasunori Yamamoto (DBCLS)
   - Soichi Ogishima (ToMMo, Tohoku Univ)
+  - Yui Asano (penqe)
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #phenotype

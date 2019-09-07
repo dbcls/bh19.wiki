@@ -24,6 +24,11 @@ We have obtained the specification of Nikkaji RDF, and have developed a python s
 In the process of testing, we found  many tricky structures, for example, LISP-like lists of compound names.
 We decided to discard the structure and order information of names for easier searching of names.
 
+We also compared Nikkaji and PubChem and found non 1-to-1 correspondence. The list of such entries were shared, and the inconsistencies were classified.
+
+* The first group (“2 or 3 Nikkaji entries for a CID”) were investigated. They are stereoisomers, so either Nikkaji entry should link to another CID. A problem is that cis/trans ambiguity is not represented in Nikkaji MOL files.
+* The second group (“2 Nikkaji entries for a structure”) and the third (“2 Nikkaji entries have the same name”) will be handed to the Nikkaji curators.
+
 ## Write a conclusion
 
 The working group made a solution for the problem.

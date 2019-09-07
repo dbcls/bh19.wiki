@@ -29,3 +29,5 @@ https://github.com/webyrd/mediKanren
 ** `yaml2sexp.py` generates the `biolink.scm` file, which contains an s-expression version of the Biolink yaml file
 
 ** `yaml.scm` contains miniKanren relations, and Chez Scheme code that generates miniKanren relations based on `biolink.scm` (basically these are giant `conde` clauses that can be though of as relational tables);  `yaml.scm` also contains tests for the relations.
+
+Chris and Deepak are guiding us wrt the Biolink semantics

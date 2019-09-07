@@ -31,3 +31,11 @@ https://github.com/webyrd/mediKanren
 ** `yaml.scm` contains miniKanren relations, and Chez Scheme code that generates miniKanren relations based on `biolink.scm` (basically these are giant `conde` clauses that can be though of as relational tables);  `yaml.scm` also contains tests for the relations.
 
 Chris and Deepak are guiding us wrt the Biolink semantics
+
+TODO
+
+* integrate into the Racket mediKanren code
+
+* integrate with the data categories in the KGs
+
+* create query editor with decent type error messages, autocomplete, query synthesis, etc.

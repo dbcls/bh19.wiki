@@ -1,3 +1,31 @@
+# Project title
+
+- Author 1 with ORCIDs(!) http://orcid.org/0000000000
+- 
+
+## State the problem you worked on
+
+It is still a big problem.
+
+## Give the state-of-the art/plan
+
+The working group has a plan...
+
+## Describe what you have done/results starting with The working group created...
+
+The working group created this. https://yourawesomeproduct.org
+
+## Write a conclusion
+
+The working group made a solution for the problem.
+
+## Write up any future work
+
+Future!
+
+---
+
+
 # Publishing ROs, the Jupyter Notebook use case
 * Category: Reproducible Science
 * Lead: Alexander Garcia / Pjotr Prins

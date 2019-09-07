@@ -18,7 +18,7 @@
 The working group has a plan...
 
 ## Describe what you have done/results starting with The working group created...
-
+### DruMAP
 ### Nikkaji
 We have obtained the specification of Nikkaji RDF, and have developed a python script to convert the original Nikkaji (in JSON format) to RDF format. We tested the script on a portion of Nikkaji JSON data and confirmed that the output is in accordance with the specification.
 In the process of testing, we found  many tricky structures, for example, LISP-like lists of compound names.

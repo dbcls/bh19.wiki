@@ -1,7 +1,7 @@
 # Project title
 
 - Author 1 with ORCIDs(!) http://orcid.org/0000000000
-- 
+- Hideki Hatanaka https://orcid.org/0000-0002-0587-2460
 
 ## State the problem you worked on
 

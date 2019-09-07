@@ -21,8 +21,6 @@ The working group aimed to improve proteomics database ...
 
 The following tasks were accomplished during the BH19: 1) variant data inclusion
 
-The working group has a plan...
-
 ## Write a conclusion
 
 The working group made a solution for the problem.

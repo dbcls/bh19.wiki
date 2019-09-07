@@ -12,6 +12,8 @@
 - Naohisa Goto
 - Masahiro Kasahara
 - Takeshi Fujino
+- Ioanna Kalvari
+- Miguel Boland
 
 
 In the pre-print process we should emphasize the structure of a (pre-publishable)

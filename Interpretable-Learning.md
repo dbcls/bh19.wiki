@@ -1,5 +1,9 @@
 # Interpretable learning 
 
+## Members
+- Nuria Rosinach-Queralt
+- [Robert Hoehndorf](https://orcid.org/0000-0001-8149-5890)
+
 ## Aim
 The working group on Interpretable Learning explored methods to generate predictive models that can also generate an explanation.
 

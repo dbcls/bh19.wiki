@@ -11,7 +11,7 @@
 ## State the problem you worked on
 - RDFization of DruMAP (drug metabolism/pharmacokinetics database)
 - Nikkaji (chemical compound dictionary (ja/en))
-   - Its RDF has changed as the provider 
+  - Its RDF has changed as the provider 
 
 ## Give the state-of-the art/plan
 

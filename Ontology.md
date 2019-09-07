@@ -9,16 +9,33 @@ The core issue of this project was to create an application ontology to provide 
 
 ## Give the state-of-the-art/plan
 
-We began from a draft ontology developed by [ PARTNERS ] which had placed elements of the Plant Ontology, Trait Ontology, the Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), 
+We began from a draft ontology scheme developed by [ PARTNERS ] which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), FLOPO .... [ANY OTHERS?]. 
+
+In addition to the imported classes, the scheme included mappings to Japanese vocabulary standards such as [ADD: CVO, ... MORE?] as well as new classes specific to our application.
+
+While this ontology provided a firm basis, optimisation and further alignment with reference ontologies and more consistent use of object properties (logical relations) was needed to increase its value, especially to machine agents.
 
 ## Describe what you have done/results starting with The working group created...
 
+The working group created a refined and simplified application ontology scheme which 1) removed classes which were either extraneous or ambiguous, 2) specifies more consistent use of axioms across imported and locally minted terms, and 3) provides patterns to extend this work to other applications with differing crops, environmental conditions, and/or measured properties.
+
+Further, the working group reported inconsistencies or points of semantic ambiguity back to the respective reference ontologies, which have marked them for review.
+
+[ADD IMAGE]
+
 ## Write a conclusion
+
+In conclusion, our collaboration of local practitioners with developers of reference ontologies during this hackathon allowed us to rapidly refine our application ontology for soy bean cultivation in an experimental setting, further aligning it to reference ontologies in the process. We were also able to motivate discussions in several of those reference ontologies to refine parts of their representations where we detected ambiguity.
 
 ## Write up any future work
 
-Integration with ontologies which represent protocols and planned processes is desirable, to allow methodology and reporting on experimental processes to be placed within our model.
+Integration with ontologies which represent protocols and planned processes is desirable, to allow methodology and reporting on experimental processes to be placed within our model. The same is true for sensor ontologies as well as more Japanese terminological resources to increase national relevance of our work.
 
+Further attention to the semantics of the use case's environmental setting and experimental conditions is also desirable, to enable more automated discovery of and reasoning over links between environments, genotypes, and phenotypes.
+
+We also intend to create a functional OWL artifact based on our model. We plan to do so using the [Ontology Development Kit](https://github.com/INCATools/ontology-development-kit) to 1) maximise interoperability with exisitng ontologies 2) allow us to use standardised development procedures, and 3) ensure that our imports are logically sound and, through continuous integration, checked for consistency. 
+
+To  enhance community impact of our work, we will attempt to contribute any classes created within the application ontology that show more general value to the appropriate reference ontologies. 
 
 # Development of environment observation system
 

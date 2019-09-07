@@ -1,13 +1,13 @@
 # Proteomics database and mass spectrometry data analysis library
 
 - [Susumu Goto](https://orcid.org/0000-0003-2989-8486)
-- Yuki Moriya https://orcid.org/0000-0001-8195-5893
+- [Yuki Moriya](https://orcid.org/0000-0001-8195-5893)
 - Yu Watanabe
 - Shujiro Okuda
 - Akiyasu C. Yoshizawa
 - Satoshi Tanaka
 - Tomoyo Takami
-- Yuki Naito https://orcid.org/0000-0002-1182-6786
+- [Yuki Naito](https://orcid.org/0000-0002-1182-6786)
 
 ## State the problem you worked on
 

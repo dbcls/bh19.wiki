@@ -5,7 +5,7 @@
 - Hiromasa Ono [https://orcid.org/0000-0001-8675-963X](https://orcid.org/0000-0001-8675-963X)
 - Hidemasa Bono
 - Takeya Kasukawa
-- Takeru Nakazato
+- Takeru Nakazato [https://orcid.org/0000-0002-0706-2867](https://orcid.org/0000-0002-0706-2867)
 - Shuya Ikeda
 - Naoya Oishi
 

@@ -1,5 +1,6 @@
 # Chemical compound databases
 
+## Members
 - Evan Bolton
 - Chihiro Higuchi
 - Tatsuya Kushida
@@ -8,8 +9,8 @@
 - Hideki Hatanaka https://orcid.org/0000-0002-0587-2460
 
 ## State the problem you worked on
-
-It is still a big problem.
+- DruMAP (drug metabolism/pharmacokinetics database)
+- Nikkaji (chemical compound dictionary (ja/en))
 
 ## Give the state-of-the art/plan
 

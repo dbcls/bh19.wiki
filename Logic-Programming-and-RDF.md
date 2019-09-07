@@ -20,6 +20,20 @@ Here, we use SPARQLProg technology to compose building blocks to realize high-le
 
 Uchiyama, I., Mihara, M., Nishide, H., Chiba, H., & Kato, M. (2018). MBGD update 2018: microbial genome database based on hierarchical orthology relations covering closely related and distantly related comparisons. Nucleic acids research, 47(D1), D382-D389.
 
+
+## Extending the BioLink Model
+
+The BioLink Model is a data model developed for representing biological and biomedical knowledge. It was designed with the goal of standardizing the way information is represented in a graph store regardless of the formalism used. The working group focused on extending this model to support representation of a wide variety of knowledge. 
+
+The following tasks were accomplished as part of BH19: 
+1) represent Datasets, and its related metadata
+2) represent Family and Pedigree information, to support clinical knowledge
+3) make the provenance model more rich and descriptive
+
+For future work, the group will ensure that the new classes added to the model will have appropriate mappings to other schemas and ontologies.
+
+
+
 ##  Relational Biolink type inference for mediKanren
 
 * Remote member Nada Amin, Chris Mungall, Deepak Unni, Will Byrd

@@ -10,7 +10,7 @@ Welcome to the BioHackathon 2019 Wiki!
   - [Guide for the symposium day](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Symposium-Day)
   - [Get to the Hackathon venue](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Get-to-the-Hackathon-venue)
   - [Guide for the Hackathon](https://github.com/dbcls/bh19/wiki/BH19-Guide:-Hackathon)
-  - [Reporting your work](https://github.com/dbcls/bh19/wiki/Author-instructions)
+  - [Reporting your work](https://github.com/dbcls/bh19/wiki/Author-instructions) (author instructions)
 - Materials (WIP)
   - [BH19 Topics](http://tinyurl.com/bh19topics)
   - [BH19 Intermediate wrap up](http://tinyurl.com/bh19mid)

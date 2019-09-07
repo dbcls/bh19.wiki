@@ -1,7 +1,7 @@
-# Metadata annotation for image data
+# Project title : Metadata annotation for image data
 
-- Authors with ORCIDs(!)
- - Satoshi Kume
+## Authors with ORCIDs(!)
+ - Satoshi Kume 
 
 State the problem you worked on
 

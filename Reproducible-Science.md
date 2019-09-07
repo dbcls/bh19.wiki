@@ -13,10 +13,10 @@ It is still a big problem.
 
 The working group has a plan...
 
-### Ensure long term sustainability of JOI and tools
-One important part of this "JOI" are the key tools used as Github and Binder. Both tools belong to private platforms and users does not have any guarantee about the continuity in the maintenance of the services (see: https://help.github.com/en/articles/github-terms-of-service#o-disclaimer-of-warranties). This could be rescued regarding the long-term sustainability of the JOI
+### Ensure long term sustainability of JRO and tools
+One important part of this "JRO" are the key tools used as Github and Binder. Both tools belong to private platforms and users does not have any guarantee about the continuity in the maintenance of the services (see: https://help.github.com/en/articles/github-terms-of-service#o-disclaimer-of-warranties). This could be rescued regarding the long-term sustainability of the JRO
 
-This JOI could think of a more sustainable and scalable model. Not only based on a platform in one place but share the storage and mantained tools in a Federation. EOSC project currently offers a possibility to host services for research, practically free of charge and on a large scale. Among them is the Cloud de l'Institut Français de Bioinformatique, hosted in the Cloud IN2P3 and belonging to the EGI Federation. One of the parts of this project consisted in the creation of a Binder pilot in the OpenStack Cloud.
+This JRO could think of a more sustainable and scalable model. Not only based on a platform in one place but share the storage and mantained tools in a Federation. EOSC project currently offers a possibility to host services for research, practically free of charge and on a large scale. Among them is the Cloud de l'Institut Français de Bioinformatique, hosted in the Cloud IN2P3 and belonging to the EGI Federation. One of the parts of this project consisted in the creation of a Binder pilot in the OpenStack Cloud.
 
 ## Describe what you have done/results starting with The working group created...
 

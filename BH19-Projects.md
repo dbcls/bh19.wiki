@@ -30,3 +30,18 @@
   - Yui Asano (penqe)
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #phenotype
+
+## Schema
+- Link to the discussion note: [Schema](https://github.com/dbcls/bh19/wiki/Schema)
+- Members
+  - Simon Jupp
+  - Jose Emilio Labra Gayo
+  - Chunlei Wu (Scripps Research)
+  - Michel Dumontier
+  - Leyla Garcia
+  - Thomas Liener
+  - Tazro Ohta
+  - Núria Queralt
+
+- GitHub repo: https://github.com/hoge/fuga
+- Slack channel: #schema

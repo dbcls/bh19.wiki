@@ -7,7 +7,7 @@
 - Joel Ingulsrud https://orcid.org/0000-0002-5432-8429
 - Erick Antezana https://orcid.org/0000-0002-2497-8236
 - Leyla Garcia https://orcid.org/0000-0003-3986-0510
-- Victoria Dominguez Del Angel https://orcid.org/0000-0002-5514-6651
+- Victoria Domínguez Del Angel https://orcid.org/0000-0002-5514-6651
 
 ## State the problem you worked on
 

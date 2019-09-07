@@ -9,7 +9,7 @@
 - Sunmyoung Lee
 - Akihiro Fujita
 - Daisuke Shinmachi [https://orcid.org/0000-0002-2591-3987](https://orcid.org/0000-0002-2591-3987)
-- Masaaki Shiota
+- Masaaki Shiota [https://orcid.org/0000-0002-9174-7323](https://orcid.org/0000-0002-9174-7323)
 - Nobuyuki Aoki [https://orcid.org/0000-0002-5928-5931](https://orcid.org/0000-0002-5928-5931)
 - Yu Watanabe
 

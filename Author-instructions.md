@@ -5,6 +5,8 @@ subdocument. For the 2017 report we stuck to:
 
 ### Authors with ORCIDs(!)
 
+(the first author is the point person for the mini-publication, unless explictely specified)
+
 1. State the problem you worked on
 2. Give the state-of-the art/plan
 3. Describe what you have done/results starting with

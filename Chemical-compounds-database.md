@@ -3,7 +3,7 @@
 - Evan Bolton
 - Chihiro Higuchi
 - Tatsuya Kushida
-- Yuka Tateisi
+- Yuka Tateisi https://orcid.org/0000-0002-3813-5782
 - Tetsuo Katsuragi
 - Hideki Hatanaka https://orcid.org/0000-0002-0587-2460
 

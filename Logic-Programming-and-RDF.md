@@ -1,5 +1,9 @@
 # Logic Programming and RDF
 
+## Authors
+
+[Chris Mungall](https://orcid.org/0000-0002-6601-2165), William E. Byrd, [Pjotr Prins](http://orcid.org/0000-0002-8021-9162)
+
 ## Introduction
 
 Logic programming allows for powerful queries. During Biohackathon 2019 we aim to make a show case

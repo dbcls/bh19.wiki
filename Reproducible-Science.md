@@ -1,7 +1,16 @@
 # Project title
 
-- Author 1 with ORCIDs(!) http://orcid.org/0000000000
-- Dominguez Del Angel Victoria https://orcid.org/0000-0002-5514-6651
+- Alexander Garcia http://orcid.org/0000-0003-1238-2539
+
+- Pjotr Prins http://orcid.org/0000-0002-8021-9162
+
+- Joel Ingulsrud https://orcid.org/0000-0002-5432-8429
+
+- Erick Antezana https://orcid.org/0000-0002-2497-8236
+
+- Leyla Garcia https://orcid.org/0000-0003-3986-0510
+
+- Victoria Domínguez Del Angel https://orcid.org/0000-0002-5514-6651
 
 ## State the problem you worked on
 

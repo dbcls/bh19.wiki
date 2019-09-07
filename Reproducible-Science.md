@@ -7,7 +7,7 @@
 
 It is still a big problem.
 
-## Give the state-of-the art/plan
+## Give the state-of-the art/plan
 
 The working group has a plan...
 

@@ -1,19 +1,50 @@
-**Microbial growth media database and prediction**
+# Microbial growth media database and prediction
+- [Susumu Goto](https://orcid.org/0000-0003-2989-8486) [contact]
+- [Yuki Moriya](https://orcid.org/0000-0001-8195-5893)
+- [Shuichi Kawashima](https://orcid.org/0000-0001-7883-3756)
 
-Susumu Goto (https://orcid.org/0000-0003-2989-8486), Yuki Moriya (https://orcid.org/0000-0001-8195-5893), Shuichi Kawashima (https://orcid.org/0000-0001-7883-3756)
 
-**(State the problem)** Growth media database is ...
-**(State of the art/plan)** The working group aimed to predict microbial phenotypes from their genome information...
-**(Work executed)** The following tasks were accomplished during the BH19: 1) linking microbial genome clustering to growth media information...
-**(Future work)** In the future, the working group will ...
+## State the problem you worked on
 
-(**figure and references)** 
+Growth media database is ...
 
-Make sure references are added in the format:
 
-Authors (surname, letters) (year). Title. Journal ref. DOI.
+## Give the state-of-the art/plan
 
-        Adachi, T., Kawamura, K., Furusawa, Y., Nishizaki, Y., Imanishi, N., Umehara,
-        S., et al. (2017). Japan’s 827 initiative on rare and undiagnosed diseases
-        (IRUD): towards an end to the diagnostic odyssey. Eur. J. 828 Hum. Genet. 25,
-        1025
+The working group aimed to predict microbial phenotypes from their genome information…
+From microorganism genome to phenotypic information
+Genome -> pathways/modules -> phenotypes
+Similarity between organisms by their metabolic functions
+
+
+## Describe what you have done/results starting with The working group created...
+
+The following tasks were accomplished during the BH19: 1) linking microbial genome clustering to growth media information...
+MAPLE Metabolic function annotation by KEGG module.
+Hierarchical clustering by module existence.
+Phenotype annotation by GOLD, TogoGenome, Mannual annotation in TogoDB
+
+Fig. 1: Node: organisms. Color: oxygen requirements such as anaerobe, aerobe, ...
+
+Growth Media (GM) for microorganisms: JCM (RIKEN), NBRC (NITE), Literature mining (manual annotation)
+Components are described with GMO: GM Ontology
+TogoStanza
+
+Fig. 2: 
+
+
+## Write a conclusion
+
+The working group made a solution for the problem.
+Functional annotation and classification
+Related growth media
+Phenotype annotation: TogoDB, TogoGenome,... 
+
+
+## Write up any future work
+
+We continue to improve data, interface and genome-phenotype associations.
+
+
+## Reference
+Arai, W., Taniguchi, T., Goto, S., Moriya, Y., Uehara, H., Takemoto, K., Ogata, H. and Takami, H. (2018) MAPLE 2.3.0: An improved system for evaluating the functionomes of genomes and metagenomes. Biosci. Biotechnol. Biochem., 82:1515-1517. doi: 10.1080/09168451.2018.1476122

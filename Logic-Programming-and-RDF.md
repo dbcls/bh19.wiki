@@ -2,7 +2,7 @@
 
 ## Authors
 
-[Chris Mungall](https://orcid.org/0000-0002-6601-2165), William E. Byrd, [Pjotr Prins](http://orcid.org/0000-0002-8021-9162)
+[Chris Mungall](https://orcid.org/0000-0002-6601-2165), William E. Byrd, [Pjotr Prins](http://orcid.org/0000-0002-8021-9162), Nada Amin, Deepak Unni,
 
 ## Introduction
 

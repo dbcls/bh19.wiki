@@ -43,4 +43,9 @@ Future!
 * Goal: Finalize publication and organize submission
 * Link to the project page (if any):
 * Slack channel: none
-* STATUS: to be submitted on the 3er of Sept at 10PM (Japanese time)
+* STATUS: 
+
+- the paper has been submitted on the 4th of Sept to PLoS Computational Science (Ten simple rules)
+- Toshiaki is the corresponding author
+- a cover letter has also been submitted along with the manuscript. In that letter, several reviewers were proposed
+- 

@@ -8,7 +8,7 @@
 - Shinichiro Tsuchiya
 - Sunmyoung Lee
 - Akihiro Fujita
-- Daisuke Shinmachi
+- Daisuke Shinmachi [https://orcid.org/0000-0002-2591-3987](https://orcid.org/0000-0002-2591-3987)
 - Masaaki Shiota
 - Nobuyuki Aoki
 - Yu Watanabe

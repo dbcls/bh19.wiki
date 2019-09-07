@@ -4,7 +4,7 @@
 ## Members
 - Issaku Yamada [https://orcid.org/0000-0001-9504-189X](https://orcid.org/0000-0001-9504-189X)
 - Julien Mariethoz [https://orcid.org/0000-0001-8974-4417](https://orcid.org/0000-0001-8974-4417)
-- Evan Bolton
+- Evan Bolton [https://orcid.org/0000-0002-5959-6190](https://orcid.org/0000-0002-5959-6190)
 - Shinichiro Tsuchiya
 - Sunmyoung Lee
 - Akihiro Fujita

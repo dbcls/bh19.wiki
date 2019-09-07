@@ -45,3 +45,19 @@
 
 - GitHub repo: https://github.com/hoge/fuga
 - Slack channel: #schema
+
+## Genome Graphs as a Framework for Precision Medicine
+- Members
+  - Josiah Seaman (Contact Author: josiah.seaman@gmail.com) (Royal Botanic Gardens Kew)
+    - ORCID: https://orcid.org/0000-0003-2374-630X
+  - Erik Garrison (University of California, Santa Cruz)
+  - Toshiyuki Yokoyama (The University of Tokyo)
+  - Simon Heumos (Quantitative Biology Center (QBiC) Tübingen, Pantograph)
+  - Jerven Bolleman ()
+  - Ben Busby (NCBI, NLM, NIH)
+  - Christian Fischer (University of Tennessee, Health Science Center) 
+  - Jouni Sirén (University of California, Santa Cruz)
+  - Michael R. Crusoe (Open Science Foundation)
+
+- GitHub repo: graphgenome.org  https://github.com/graph-genome
+- Slack channel: #graphgenome

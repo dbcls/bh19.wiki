@@ -1,4 +1,4 @@
-# Project title
+# Chemical compound databases
 
 - Evan Bolton
 - Chihiro Higuchi

@@ -22,8 +22,10 @@ Uchiyama, I., Mihara, M., Nishide, H., Chiba, H., & Kato, M. (2018). MBGD update
 
 * Goal: implement a relational type inferencer for the Biolink model in miniKanren, which can be integrated into mediKanren
 
-* Nada added a `yaml` subdirectory to the mediKanren GitHub page:
+* Nada added a `yaml` subdirectory to the mediKanren GitHub page, and created multiple files:
 
 https://github.com/webyrd/mediKanren
 
 ** `yaml2sexp.py` generates the `biolink.scm` file, which contains an s-expression version of the Biolink yaml file
+
+** `yaml.scm` contains miniKanren relations, and Chez Scheme code that generates miniKanren relations based on `biolink.scm` (basically these are giant `conde` clauses that can be though of as relational tables)

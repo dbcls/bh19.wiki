@@ -1,19 +1,32 @@
-Proteomics database and mass spectrometry data analysis library
+# Proteomics database and mass spectrometry data analysis library
 
-Susumu Goto (https://orcid.org/0000-0003-2989-8486), Yuki Moriya (https://orcid.org/0000-0001-8195-5893), Yu Watanabe, Shujiro Okuda, Akiyasu C. Yoshizawa, Satoshi Tanaka, Tomoyo Takami, Yuki Naito (https://orcid.org/0000-0002-1182-6786)
+- Susumu Goto https://orcid.org/0000-0003-2989-8486
+- Yuki Moriya (https://orcid.org/0000-0001-8195-5893
+- Yu Watanabe
+- Shujiro Okuda
+- Akiyasu C. Yoshizawa
+- Satoshi Tanaka
+- Tomoyo Takami
+- Yuki Naito https://orcid.org/0000-0002-1182-6786
 
-**(State the problem)** Proteomics is ...
-**(State of the art/plan)** The working group aimed to improve proteomics database ...
-**(Work executed)** The following tasks were accomplished during the BH19: 1) variant data inclusion
-**(Future work)** In the future, the working group will ...
+## State the problem you worked on
 
-(**figure and references)** 
+Proteomics is ...
 
-Make sure references are added in the format:
+## Give the state-of-the art/plan
 
-Authors (surname, letters) (year). Title. Journal ref. DOI.
+The working group aimed to improve proteomics database ...
 
-        Adachi, T., Kawamura, K., Furusawa, Y., Nishizaki, Y., Imanishi, N., Umehara,
-        S., et al. (2017). Japan’s 827 initiative on rare and undiagnosed diseases
-        (IRUD): towards an end to the diagnostic odyssey. Eur. J. 828 Hum. Genet. 25,
-        1025
+## Describe what you have done/results starting with The working group created...
+
+The following tasks were accomplished during the BH19: 1) variant data inclusion
+
+The working group has a plan...
+
+## Write a conclusion
+
+The working group made a solution for the problem.
+
+## Write up any future work
+
+Future!

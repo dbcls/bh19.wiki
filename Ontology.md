@@ -47,7 +47,36 @@ To  enhance community impact of our work, we will attempt to contribute any clas
 RDFS/OWL can be useful to search data efficiently from LOD if data follows data models defined by them. To use restrictions from OWL/RDFS for search of RDF dataset, how real datasets follow restrictions should be investigated. To do so, RDF dataset validation using restrictions with owl/rdfs are considered.
 
 ## Give the state-of-the-art/plan
-
+We selected six types restrictions to validate as follows. 
+1.  ex:Domain rdf:type rdfs:Class.
+    ex:Range rdf:type rdfs:Class.
+    ex:property rdfs:domain ex:Domain;
+                rdfs:range ex:Range.`
+2.  ex:Domain rdf:type rdfs:Class.
+    ex:property rdfs:domain ex:Domain;
+                rdfs:range xsd:(datatype).
+3. ex:Class1 rdf:type rdfs:Class.
+    ex:Class2 rdf:type rdfs:Class.
+    ex:Class1 rdfs:subClassOf ex:Class3.
+    ex:Class3 ex:p owl:Restriction;
+              owl:onProperty ex:prop;
+              owl:someValuesFrom ex:Class2.
+4. ex:Class1 rdf:type rdfs:Class.
+    ex:Class1 rdfs:subClassOf ex:Class3.
+    ex:Class3 ex:p owl:Restriction;
+              owl:onProperty ex:prop;
+              owl:someValuesFrom xsd:(datatype).
+5. ex:Class1 rdf:type rdfs:Class.
+    ex:Class2 rdf:type rdfs:Class.
+    ex:Class1 rdfs:subClassOf ex:Class3.
+    ex:Class3 ex:p owl:Restriction;
+              owl:onProperty ex:prop;
+              owl:allValuesFrom ex:Class2.
+6. ex:Class1 rdf:type rdfs:Class.
+    ex:Class1 rdfs:subClassOf ex:Class3.
+    ex:Class3 ex:p owl:Restriction;
+              owl:onProperty ex:prop;
+              owl:allValuesFrom xsd:(datatype).
 ## Describe what you have done/results starting with The working group created...
 
 ## Write a conclusion

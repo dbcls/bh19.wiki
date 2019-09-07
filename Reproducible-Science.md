@@ -7,7 +7,7 @@
 - Joel Ingulsrud https://orcid.org/0000-0002-5432-8429
 - Erick Antezana https://orcid.org/0000-0002-2497-8236
 - Leyla Garcia https://orcid.org/0000-0003-3986-0510
-- Victoria Dominguez https://orcid.org/0000-0002-5514-6651
+- Victoria Dominguez Del Angel https://orcid.org/0000-0002-5514-6651
 
 ## State the problem you worked on
 
@@ -35,7 +35,7 @@ Future!
 # Publishing ROs, the Jupyter Notebook use case
 * Category: Reproducible Science
 * Lead: Alexander Garcia / Pjotr Prins
-* Members: Joel Ingulsrud, Erick Antezana, Victoria Domínguez del Angel, Leyla Garcia, (interested Nuria QR)
+* Members: Joel Ingulsrud, Erick Antezana, Victoria Domínguez Del Angel, Leyla Garcia, (interested Nuria QR)
 * One-line description: ROs with focus on JNs. We request from BH2019 participants to build a JN presenting the work they did. Authors are free to build the JN in whatever way they want, datasets have to be available, so does code. The JN should explain how to run the experiment-code. Authors are expected to have a small readme explaining what the work is about, what is the problem, what is the outcome.
 * Goal: how to publish JNs. Create a one-page [Author Guidelines document](https://docs.google.com/document/d/1ENz14v6hMOg3CHDNVwxNw5ah72pJN5yDQy2r_XqCm_M/edit?ts=5d6cd5ce#heading=h.nwg4eoq757r6) based on a simplified GitHub + mybinder.org scenario.
 * Link to the project page: [https://github.com/dbcls/bh19/wiki/Reproducible-Science](https://github.com/dbcls/bh19/wiki/Reproducible-Science)

@@ -4,8 +4,8 @@
 - [HackMD](https://hackmd.io/xIwM5tSKRQOL-TvEbUv38w?both)
 
 ## Members
-- Toyofumi Fujiwara
-- Orion Buske
+- lead: Toyofumi Fujiwara
+- lead: Orion Buske
 - Mariel Marshall
 - Ryota Yamada
 - Kota Ninomiya
@@ -15,13 +15,13 @@
 - Soichi Ogishima
 
 ## Projects
-- Rare Disease Doctors
-- Mapping Nanbyo diseases to MONDO diseases
-- PubCaseFinder RDF
-- HPO Japanese
+- 1. Rare Disease Doctors
+- 2. Mapping Nanbyo diseases to MONDO diseases
+- 3. Building PubCaseFinder RDF
+- 4. HPO Japanese update
 
 
-# Rare Disease Doctors
+# 1. Rare Disease Doctors
 
 - Toyofumi Fujiwara https://orcid.org/0000-0002-0170-9172
 - Orion Buske https://orcid.org/0000-0002-9064-092X
@@ -80,7 +80,7 @@ We made a dataset of 736,415 authors - 7,759 diseases relations and several data
 
 
 
-# Mapping Nanbyo diseases to MONDO diseases
+# 2. Mapping Nanbyo diseases to MONDO diseases
 - Ryota Yamada https://orcid.org/0000-0002-6617-2740
 - Kota Ninomiya https://orcid.org/0000-0002-7381-1643
 - Orion Buske https://orcid.org/0000-0002-9064-092X
@@ -130,7 +130,7 @@ The experts will check the results and create a completely map for Nanbyo diseas
 
 
 
-# Building PubCaseFinder RDF 
+# 3. Building PubCaseFinder RDF 
 
 - Jae-moon Shin
 - Atsuko yamaguchi
@@ -157,8 +157,6 @@ SPARQL endpoint : https://pubcasefinder-rdf.dbcls.jp/sparql
 4) Compared Phenotype-Gene relations derived from our RDF data with Phenotype-Gene relations provided at the HPO website(Figure 2).
 
 ![](https://i.imgur.com/Wxtm9w8.png)
-
-
 
 
 ## Write a conclusion

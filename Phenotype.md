@@ -12,6 +12,7 @@
 - Jae-moon Shin
 - Yui Asano
 - Yasunori Yamamoto
+- Atsuko yamaguchi
 - Soichi Ogishima
 
 ## Projects

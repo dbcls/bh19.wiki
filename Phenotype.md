@@ -21,6 +21,7 @@
 - 4. HPO Japanese update
 
 
+  
 # 1. Rare Disease Doctors
 
 - Toyofumi Fujiwara https://orcid.org/0000-0002-0170-9172
@@ -75,11 +76,7 @@ We made a dataset of 736,415 authors - 7,759 diseases relations and several data
 - add country filter, nanbyo
 
 
-
-
-
-
-
+  
 # 2. Mapping Nanbyo diseases to MONDO diseases
 - Ryota Yamada https://orcid.org/0000-0002-6617-2740
 - Kota Ninomiya https://orcid.org/0000-0002-7381-1643
@@ -126,10 +123,7 @@ The experts will check the results and create a completely map for Nanbyo diseas
 
 
 
-
-
-
-
+  
 # 3. Building PubCaseFinder RDF 
 
 - Jae-moon Shin

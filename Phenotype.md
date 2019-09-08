@@ -48,7 +48,7 @@ We can search for experts for rare diseases in Orphanet which provides a searcha
         - Annotated those abstracts with OMIM / Orphanet diseases
     - Made a list of 148,940 Japanese doctors who are officially allowed to diagnose Nanbyo patients
     - Made a list of 37,819 Japanese pediatricians who are officially allowd to diagnose Nanbyo children
-- Made datesets for evaluation of machine liearning methods
+- Made four datesets for evaluation of machine liearning methods
     - Scraped 2013 expert-disease pairs from GeneReviews
     - Scraped 2876 expert-disease pairs from all the Orphanet disease articles
     - Scraped 192 expert-disease pairs from MHLW Nanbyo research group data (including only Japanese)
@@ -68,7 +68,7 @@ We can search for experts for rare diseases in Orphanet which provides a searcha
 
 ## Write a conclusion
 
-We made a dataset of 736,415 authors - 7,759 diseases relations and several datasets for the evaluation of machine learning methods. We released Rare Disease Doctors (https://rarediseasedoctors.dbcls.jp/), a new searchable directory of rare disease experts in a freely available web application. 
+We made a dataset of 736,415 authors - 7,759 diseases relations and four datasets for the evaluation of machine learning methods. We released Rare Disease Doctors (https://rarediseasedoctors.dbcls.jp/), a new searchable directory of rare disease experts in a freely available web application. 
 
 ## Write up any future work
 

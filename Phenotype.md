@@ -15,10 +15,10 @@
 - Soichi Ogishima
 
 ## Projects
-- 1. Rare Disease Doctors
-- 2. Mapping Nanbyo diseases to MONDO diseases
-- 3. Building PubCaseFinder RDF
-- 4. HPO Japanese update
+1. Rare Disease Doctors
+2. Mapping Nanbyo diseases to MONDO diseases
+3. Building PubCaseFinder RDF
+4. HPO Japanese update
 
 
   

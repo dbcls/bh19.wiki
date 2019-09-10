@@ -7,7 +7,7 @@
 - [Tazro Ohta](https://orcid.org/0000-0003-3777-5945)
 - [Tomoya Tanjo](https://orcid.org/0000-0002-4421-9659)
 - [Alexander Kanitz](https://orcid.org/0000-0002-3468-0652)
-- Ralf Schmidt
+- [Ralf Schmidt](https://orcid.org/0000-0002-4128-1449)
 - [Kozo Nishida](http://orcid.org/0000-0001-8501-7319)
 - [Naohisa Goto](http://orcid.org/0000-0001-8953-046X)
 - [Masahiro Kasahara](http://orcid.org/0000-0001-8430-1414)

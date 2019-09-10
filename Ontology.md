@@ -9,7 +9,7 @@ The core issue of this project was to create an application ontology to provide 
 
 ## Give the state-of-the-art/plan
 
-We began from a draft ontology scheme developed by [ PARTNERS ] which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), FLOPO .... [ANY OTHERS?]. 
+We began from a draft ontology scheme developed by [ PARTNERS ] which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), Flora Phenotype Ontology (FLOPO) .... [ANY OTHERS?]. 
 
 In addition to the imported classes, the scheme included mappings to Japanese vocabulary standards such as [ADD: CVO, ... MORE?] as well as new classes specific to our application.
 

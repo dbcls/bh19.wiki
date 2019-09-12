@@ -17,7 +17,7 @@ The core issue of this project was to create an application ontology to provide 
 
 We began from the development of draft ontology for soy bean which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), Flora Phenotype Ontology (FLOPO) and Interlinking Ontology for Biological Concepts (IOBC) [ANY OTHERS?]. 
 
-In addition to the imported classes, the scheme included mappings to Japanese vocabulary standards such as [ADD: CVO, ... MORE?] as well as new classes specific to our application.
+In addition to the imported classes, the scheme included mappings to Japanese vocabulary standards such as Agricutlure Activity Ontology (AAO) and Crop VOcabulary (CVO) as well as new classes specific to our application.
 
 While this ontology provided a firm basis, optimisation and further alignment with reference ontologies and more consistent use of object properties (logical relations) was needed to increase its value, especially to machine agents.
 

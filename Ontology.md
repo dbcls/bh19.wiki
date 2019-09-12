@@ -159,6 +159,6 @@ This mini-project engaged a number of BioHackthon participants in the developmen
 
 ## Write up any future work
 
-The content captured in the BioHackathon will be woven into ENVO, SDGIO, and - as needed - associated ontologies to provide rich expression. They will be made available to all users over the next few release cycles, with the submitters and the BioHackathon event nano-credited.
+The content captured in the BioHackathon will be woven into ENVO, SDGIO, and - as needed - associated ontologies to provide rich expression for multiple applications. They will be made available to all users over the next few release cycles, with the submitters and the BioHackathon event nano-credited.
 
 In the near- to mid-term, we hope that efforts such as these brings communities across the domains of life, planetary, and development sciences and operations closer together around linked data technologies.

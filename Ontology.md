@@ -85,8 +85,8 @@ We selected six types restrictions to validate as follows.
 
 # Development of environment observation system
 
-- [Norio Kobayashi] (https://orcid.org/0000-0002-2962-0073)
-- [Pier Luigi Buttigieg] (https://orcid.org/0000-0002-4366-3088)
+- [Norio Kobayashi](https://orcid.org/0000-0002-2962-0073)
+- [Pier Luigi Buttigieg](https://orcid.org/0000-0002-4366-3088)
 
 ## State the problem you worked on
 As a first challenge of development of IoT (Internet of Things) device which exchanges RDF data, we have developed a practical environment observation system which works under harsh conditions such as in the forest.

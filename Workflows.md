@@ -184,14 +184,37 @@ Wikipathways ([WP3604](https://www.wikipathways.org/index.php/Pathway:WP3604))
 4. Write a conclusion
 5. Write up any future work
 
-#### Deveopment template (Tanjo)
+#### Deveopment template to write CWL tool and workflow definitions (Tanjo)
 1. State the problem you worked on
+    - There are several materials to learn CWL such as the [specification](https://www.commonwl.org/v1.1/), [User Guide](https://www.commonwl.org/user_guide/) and [existing CWL definitions provided by the community](https://github.com/pitagora-network/pitagora-cwl).
+    - However, preparing development environment is not easy task for users (Note: it is not limited to CWL). For example, we can use `pip` or `conda` command to install cwltool because it is written in Python. But it is not clear which is better. Furthermore, in Python ecosystem, there are too many tools that are related to environment construction, such as package managers, python version managers and virtual environment construction tools: [pyenv](https://github.com/pyenv/pyenv), [venv](https://docs.python.org/3/library/venv.html), [virtualenv](https://virtualenv.pypa.io/en/latest/#), [pipenv](https://github.com/pypa/pipenv), [conda](https://docs.conda.io/en/latest/) and [pip](https://docs.python.org/3/installing/index.html), etc.
+    - It is hard for users to choose good or appropriate development tool(s) to construct the environment.
+      - It would be nice if there is an environment in which the development tools are already installed.
+      - But it is not realistic to develop yet another development tools to solve the problem. It will cause further fragmentation of development tools.
 2. Give the state-of-the art/plan
+    - Recently, Microsoft developed a [remote development extension](https://code.visualstudio.com/docs/remote/remote-overview) for [Visual Studio Code](https://code.visualstudio.com). It connects to remote machines, virtual machines, or docker containers and provides users with connected development environment. We can develop something just like we develop with our local machine.
+    - Especially, in the case of the remote development extension for containers, we can customize the container by providing `Dockerfile` or/and `docker-compese.yml`.
+    - It would be nice if there is a repository that includes an appropriate `Dockerfile` and `docker-compose.yml` that provides a container in which development tools such as a reference workflow engine, a testing framework, and docker are already installed.
 3. Describe what you have done/results starting with
    The working group created...
-   - https://github.com/tom-tan/cwl-for-remote-container-template
+   - We developed a [template repository to develop CWL tool and workflow definitions](https://github.com/tom-tan/cwl-for-remote-container-template) for a remote container extension for Visual Studio Code. Once users clone it to the local machine and open it by using `Remote-Contaiers: Open Folder in Container...`, Visual Studio Code automatically builds a container that includes all necessary development tools according to the [Dockerfile provided by the repository](https://github.com/tom-tan/cwl-for-remote-container-template/blob/master/.devcontainer/Dockerfile) and configures the docker-in-docker by using the [docker-compose.yml provided by the repository](https://github.com/tom-tan/cwl-for-remote-container-template/blob/master/.devcontainer/docker-compose.yml).
+    - It provides the following tools:
+        - [cwltool](https://github.com/common-workflow-language/cwltool): A reference runner of CWL
+        - [cwltest](https://github.com/common-workflow-language/cwltest): A testing framework for CWL
+        - [benten](https://github.com/rabix/benten): A language server for CWL that provides users with enhanced development environment
+    - Also, it provides template configurations of the following testing frameworks and services
+        - `test.yml` for cwltest: By adding a new test entry to it, users can check the developed CWL files pass the test by using cwltest
+        - Configurations for the following CI services. By integrating the corresponding services, they automatically check the developed CWL files pass the test by using cwltest for each commit:
+            - [Travis CI](https://travis-ci.org)
+            - [Github Actions](https://github.com)
+            - [CircleCI](https://circleci.com)
+            - [Gitlab CI](https://gitlab.com)
 4. Write a conclusion
+    - We developed a repository that provides users with a development environment that includes development tools for CWL.
+    - Also, we provide templates for testing framework and CI services.
+    - The developed repository encourages people to write more CWL tool and workflow definitions as well as to write tests for them.
 5. Write up any future work
+    - It is a promising approach to provide a development environment as well as the development materials such as source codes and documents in the repository. We will apply this approach to other CWL related tools.
 
 ### Help people who want to write workflows(everyone)
 1. State the problem you worked on

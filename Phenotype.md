@@ -16,13 +16,13 @@
 - Soichi Ogishima
 
 ## Projects
-1. [Rare_Disease_Doctors](#Rare_Disease_Doctors)
+1. [Rare_Disease_Doctors](#Rare Disease Doctors)
 2. Mapping Nanbyo diseases to MONDO diseases
 3. Building PubCaseFinder RDF
 4. HPO Japanese update  
 
 
-# Rare_Disease_Doctors
+# Rare Disease Doctors
 
 - Toyofumi Fujiwara https://orcid.org/0000-0002-0170-9172
 - Orion Buske https://orcid.org/0000-0002-9064-092X

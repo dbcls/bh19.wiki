@@ -1,7 +1,13 @@
 # Project title
 
 - [Pier Luigi Buttigieg](https://orcid.org/0000-0002-4366-3088)
-- Authors name with ORCID
+- Hiromi Kanegae
+- Kouji Kozaki
+- Robert Hoehndorf
+- Chris Mungall
+- Tatsuya Kushida
+- Atsuko Yamaguchi
+- Hiroshi Masuya
 
 ## State the problem you worked on
 

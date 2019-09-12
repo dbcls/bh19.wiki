@@ -11,11 +11,11 @@
 
 ## State the problem you worked on
 
-The core issue of this project was to create an application ontology to provide a semantic framework for experiments evaluating the effect of growth conditions and varietal on the properties of soy beans destined for agronomic markets. Importantly, we sought to ensure that this ontology interoperates with existing reference ontologies while showing local fitness-for-purpose.
+The core issue of this project was to create an application ontology to provide a semantic framework for experiments evaluating the effect of growth conditions and varietal on the properties of crops destined for agronomic markets. Importantly, we sought to ensure that this ontology interoperates with existing reference ontologies while showing local fitness-for-purpose.
 
 ## Give the state-of-the-art/plan
 
-We began from a draft ontology scheme developed by [ PARTNERS ] which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), Flora Phenotype Ontology (FLOPO) .... [ANY OTHERS?]. 
+We began from the development of draft ontology for soy bean which had placed elements of the Plant Anatomy Ontology (PO), Trait Ontology (TO), Phenotypic Quality Ontology (PATO), the Environment Ontology (ENVO), Flora Phenotype Ontology (FLOPO) and Interlinking Ontology for Biological Concepts (IOBC) [ANY OTHERS?]. 
 
 In addition to the imported classes, the scheme included mappings to Japanese vocabulary standards such as [ADD: CVO, ... MORE?] as well as new classes specific to our application.
 

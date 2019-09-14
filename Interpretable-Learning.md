@@ -28,10 +28,10 @@ Need to explore some of the different sampling and prediction methods.
 ## Decision Trees
 We also explored the use of logic with decision trees for prediction of relationships on biological knowledge bases. Decision Tree techniques provide a logic progam ( a decision tree ) and explanations as rules for every prediction.
 
-We applied TILDE, a first-order learning approach, to predict PPI for yeast. The calculation was memory demanding. We obtained predictions supported by explanations defined by a decision tree. We plan to compare the performance of these tools with neural network techniques.
+We applied TILDE, a first-order learning approach, to predict PPI for `yeast`. The calculation was memory demanding and it took more than 24h of computation for an organism with a total of 6,275 genes and that at least possesses 23% homologous genes to humans [Liu *et al.*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5525645/). We obtained predictions supported by explanations defined by a decision tree. We plan to compare the performance of these tools with neural network techniques.
 
 Todo:
-Need to investigate and optimize algorithm performance and implementation for biomedical big data.
+Need to investigate and optimize algorithm performance and implementation for biomedical big data and specifically for human databases.
 
 ## Code
 

@@ -1,7 +1,7 @@
 # Interpretable learning 
 
 ## Members
-- Nuria Rosinach-Queralt
+- [Núria Rosinach-Queralt](https://orcid.org/0000-0003-0169-8159)
 - [Robert Hoehndorf](https://orcid.org/0000-0001-8149-5890)
 
 ## Aim
@@ -29,6 +29,9 @@ Need to explore some of the different sampling and prediction methods.
 We also explored the use of logic with decision trees for prediction of relationships on biological knowledge bases. Decision Tree techniques provide a logic progam ( a decision tree ) and explanations as rules for every prediction.
 
 We applied TILDE, a first-order learning approach, to predict PPI for yeast. The calculation was memory demanding. We obtained predictions supported by explanations defined by a decision tree. We plan to compare the performance of these tools with neural network techniques.
+
+Todo:
+Need to investigate and optimize algorithm performance and implementation for biomedical big data.
 
 ## Code
 

@@ -2,7 +2,7 @@
 
 ## Members
 - Evan Bolton
-- Chihiro Higuchi
+- Chihiro Higuchi https://orcid.org/0000-0003-2808-2813
 - Tatsuya Kushida
 - Yuka Tateisi https://orcid.org/0000-0002-3813-5782
 - Tetsuo Katsuragi

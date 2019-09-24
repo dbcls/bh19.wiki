@@ -19,6 +19,10 @@ The working group has a plan...
 
 ## Describe what you have done/results starting with The working group created...
 ### DruMAP
+DruMAP is drug metabolism / pharmacokinetics database developped by National Institutes of Biomedical Innovation, 
+Health and Nutrition (NIBIOHN). It works on https://drumap.nibiohn.go.jp/ currently. In this time,we carried out RDFization of DruMAP database to integrate NBDC RDF portal for advanced analysis. In this RDFization, we selected 
+suitable URIs with reference to the notation of Pubmed RDF.
+
 ### Nikkaji
 We have obtained the specification of Nikkaji RDF, and have developed a python script to convert the original Nikkaji (in JSON format) to RDF format. We tested the script on a portion of Nikkaji JSON data and confirmed that the output is in accordance with the specification.
 In the process of testing, we found  many tricky structures, for example, LISP-like lists of compound names.

@@ -20,7 +20,7 @@ The working group has a plan...
 ## Describe what you have done/results starting with The working group created...
 ### DruMAP
 DruMAP is drug metabolism / pharmacokinetics database developped by National Institutes of Biomedical Innovation, 
-Health and Nutrition (NIBIOHN). It works on https://drumap.nibiohn.go.jp/ currently. In this time,we carried out RDFization of DruMAP database to integrate NBDC RDF portal for advanced analysis. In this RDFization, we selected 
+Health and Nutrition (NIBIOHN). It works on https://drumap.nibiohn.go.jp/ currently. In this time, we carried out RDFization of DruMAP database to integrate NBDC RDF portal for advanced analysis. In this RDFization, we selected 
 suitable URIs with reference to the notation of Pubmed RDF.
 
 ### Nikkaji

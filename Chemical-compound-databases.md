@@ -21,7 +21,7 @@ The working group has a plan...
 ### DruMAP
 DruMAP is drug metabolism / pharmacokinetics database developped by National Institutes of Biomedical Innovation, 
 Health and Nutrition (NIBIOHN). It works on https://drumap.nibiohn.go.jp/ currently. In this time, we carried out RDFization of DruMAP database to integrate NBDC RDF portal for advanced analysis. In this RDFization, we selected 
-suitable URIs with reference to the notation of PubChem RDF. This hackathon’s goal is to complete the RDF schema diagram.
+suitable URIs with reference to the notation of PubChem RDF. This hackathon’s goal is to complete the [RDF schema diagram](https://drive.google.com/file/d/1VC0nB338S1-dWjCvAap_GhRr9ag6EceY/view?usp=sharing).
 
 ### Nikkaji
 We have obtained the specification of Nikkaji RDF, and have developed a python script to convert the original Nikkaji (in JSON format) to RDF format. We tested the script on a portion of Nikkaji JSON data and confirmed that the output is in accordance with the specification.

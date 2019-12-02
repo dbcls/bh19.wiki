@@ -116,6 +116,8 @@ Fukuoka is the city which is famous as "the city where everything tastes good". 
 - [Kumorebi (Haruyoshi)](https://goo.gl/maps/X1EqYHi46wUuwazc6)
   - A small Sake bar where Sake-mania Japanese ladies welcome guests. Seat reservation recommended.
 - [Fukuoka Night Market (Nakasu/Seiryu Park)](https://yokanavi.com/en/event/178808/)
+- [Parlour Miyoshi](https://goo.gl/maps/ywNnToXHUMQXQuzg7)
+  - A hidden small bar where you can enjoy a variety of sake and local snacks. The owner Mr. Kurose attended the BioHackathon 2019!
 
 
 ## Options for vegetarian/vegan/halal

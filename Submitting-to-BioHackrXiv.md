@@ -1,0 +1,21 @@
+# BioHackrXiv submission
+
+[BioHackrXiv](https://biohackrxiv.org/) is a preprint server for the
+Biohackathons, Biogatherings, and Biocodefests. The idea is that
+anything you think worth reporting can become a (short and sweet)
+citeable publication.
+
+The recommended submission path is to write a document in markdown
+and push it to a git server. An example with figure and bibliography
+can be found [here](https://github.com/journal-of-research-objects/Example-BioHackrXiv-Paper). Follow the [author instructions](https://github.com/dbcls/bh19/wiki/Author-instructions).
+
+To generate a PDF, paste the repo URL into the
+[previewer](http://biohackrxiv.genenetwork.org/). Next hit 'Compile
+paper' and you should get a PDF. Any errors will be displayed.
+
+Once your paper is ready you can submit the PDF to
+https://biohackrxiv.org/!  This will send it into the editorial
+pipeline.
+
+After acceptance your publication will get a DOI that can be cited
+by others.

@@ -11,7 +11,9 @@ can be found [here](https://github.com/journal-of-research-objects/Example-BioHa
 
 To generate a PDF, paste the repo URL into the
 [previewer](http://biohackrxiv.genenetwork.org/). Next hit 'Compile
-paper' and you should get a PDF. Any errors will be displayed.
+paper' and you should get a PDF. Any errors will be displayed. For example, you can paste
+
+* https://github.com/journal-of-research-objects/Example-BioHackrXiv-Paper
 
 Once your paper is ready you can submit the PDF to
 https://biohackrxiv.org/!  This will send it into the editorial

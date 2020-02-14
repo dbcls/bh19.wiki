@@ -14,7 +14,13 @@ To generate a PDF, paste the repo URL into the
 paper' and you should get a PDF. Any errors will be displayed. For example, you can paste the following 
 link into the previewer
 
-    https://github.com/journal-of-research-objects/Example-BioHackrXiv-Paper
+    https://gitlab.com/genenetwork/example-biohackrxiv-paper
+
+or 
+
+    https://gitlab.com/genenetwork/example-biohackrxiv-paper.git
+
+As long as it contains a paper.md and optional paper.bib file. Similarly a github link can be used. Note that Firefox and Chrome browsers are known to work.
 
 Once your paper is ready you can submit the PDF to
 https://biohackrxiv.org/!  This will send it into the editorial

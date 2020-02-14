@@ -22,6 +22,8 @@ or
 
 As long as it contains a paper.md and optional paper.bib file. Similarly a github link can be used. Note that Firefox and Chrome browsers are known to work.
 
+Note: The preprint server converts markdown to PDF with pandoc. Pandoc can also be run by hand. The code that invokes pandoc can be found [here](https://github.com/pjotrp/whedon-api/blob/master/workers.rb). 
+
 Once your paper is ready you can submit the PDF to
 https://biohackrxiv.org/!  This will send it into the editorial
 pipeline.
